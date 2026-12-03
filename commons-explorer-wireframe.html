@@ -3140,6 +3140,194 @@ footer.site .cols{grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr)) 
 .f-plat img{display:block;width:100%;height:auto}
 @media(max-width:1000px){footer.site .cols{grid-template-columns:1fr 1fr}.f-plat a{margin-left:0}}
 @media(max-width:640px){footer.site .cols{grid-template-columns:1fr}}
+
+/* ---- repository (gx) list view ---- */
+.gx-results .gx-grid.is-list{grid-template-columns:1fr;gap:.85rem}
+.gx-grid.is-list .rescard{display:grid;grid-template-columns:240px minmax(0,1fr);align-items:stretch}
+.gx-grid.is-list .rescard .rth{aspect-ratio:auto;min-height:100%;height:100%;border-right:1px solid var(--line-2)}
+.gx-grid.is-list .rescard .rb{padding:1rem 1.25rem;justify-content:center}
+.gx-grid.is-list .rescard .rf{margin-top:.35rem}
+@media(max-width:700px){.gx-grid.is-list .rescard{grid-template-columns:1fr}.gx-grid.is-list .rescard .rth{aspect-ratio:16/9;min-height:0;height:auto;border-right:0}}
+
+/* ---- repository: load more ---- */
+.gx-more{display:flex;flex-direction:column;align-items:center;gap:.6rem;margin-top:1.25rem}
+.gx-more .btn[hidden],.gx-more .wf-note[hidden]{display:none}
+.gx-more .wf-note{text-transform:none;letter-spacing:0}
+
+/* ================= Design pass: reference PDF (home + thematic) ================= */
+/* section headings with an illustrated icon */
+.sec-t{display:flex;align-items:center;gap:1.1rem;min-width:0}
+.sec-ico{flex:none;width:3.6rem;height:3.6rem;display:block}
+.sec-ico svg{width:100%;height:100%;display:block}
+.sec-t h2{font-family:var(--sans);font-weight:800;font-size:clamp(1.55rem,2.4vw,2.05rem);letter-spacing:-.01em;line-height:1.15;color:#1f1d1b;margin:0}
+.sec-t .sub{margin:.3rem 0 0;color:#3d3a37;font-size:.98rem}
+.pw-head{margin-bottom:1.5rem}
+@media(max-width:700px){.sec-ico{width:2.7rem;height:2.7rem}.sec-t{gap:.8rem}}
+
+/* pathway cards: colour pill, uppercase title, green foot bar */
+.mod-home .pw-card:nth-child(1){--pill:#c76b49}
+.mod-home .pw-card:nth-child(2){--pill:#538997}
+.mod-home .pw-card:nth-child(3){--pill:#daaa59}
+.pw-card .pw-stat{display:inline-block;align-self:flex-start;background:var(--pill,var(--green));color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.32rem .85rem;border-radius:999px;margin-bottom:.85rem;line-height:1.2}
+.pw-card .mc-body h3{font-family:var(--sans);text-transform:uppercase;font-weight:800;font-size:1.02rem;letter-spacing:.005em;color:#1f1d1b}
+.mod-tile.pw-card{border-radius:0;overflow:hidden}
+.pw-card .pw-bar{display:block;flex:none;height:.8rem;background:#507d59}
+.lu-head{margin-bottom:1.5rem}
+
+/* Featured band: sage ground, burnt-orange title bar under the image */
+.wn-wrap{background:#cecfa6;border-top:0;border-bottom:0}
+.wn-wrap .wn-card{border-radius:0;border-color:#e2e2cf;background:#fff}
+.wn-wrap .wn-body{padding:0 0 1.1rem;gap:.5rem}
+.wn-wrap .wn-body>*{margin-left:1.2rem;margin-right:1.2rem}
+.wn-wrap .wn-body h4,.wn-wrap .wn-card:hover h4{background:#bd531a;color:#fff;font-family:var(--sans);font-weight:600;font-size:1.02rem;line-height:1.35;margin:0 0 .35rem;padding:.7rem 1.2rem}
+
+/* Latest Update cards: green top rule */
+#latest-update .wn-card{border-top:2px solid #507d59;border-radius:0}
+
+/* footer: pale sage ground with a green rule */
+footer.site{background:#e7efe8;border-top:4px solid #b9d1be}
+footer .bar{border-top-color:#c6d6c9}
+
+/* thematic cards: solid olive call-to-action bar */
+#thm-grid .mc-foot{background:#8a8c35;color:#fff;border:0;border-radius:0;padding:.95rem 1.3rem;margin-top:auto;font-weight:700;font-size:1.02rem;justify-content:flex-start}
+#thm-grid .mc-foot .mc-arrow{display:none}
+#thm-grid .mc-foot:hover{background:#7a7c2d;color:#fff}
+
+/* DSS tool cards: same look as the home pathway cards */
+.dss-tools .lens-card:nth-child(1){--pill:#538997}
+.dss-tools .lens-card:nth-child(2){--pill:#c76b49}
+.dss-tools .lens-card:nth-child(3){--pill:#daaa59}
+.dss-tools .lens-card:nth-child(4){--pill:#507d59}
+.dss-tools .mod-tile.lens-card{border-radius:0;border-bottom:.8rem solid #507d59;overflow:hidden}
+.dss-tools .lens-card .mc-head{padding-bottom:.1rem}
+.dss-tools .lens-card .mc-title{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:.85rem}
+.dss-tools .lens-card .mc-meta{margin:0;display:inline-block;background:var(--pill);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.32rem .85rem;border-radius:999px;line-height:1.2}
+.dss-tools .mod-tile.comp .mc-body h3{font-family:var(--sans);text-transform:uppercase;font-weight:800;font-size:1.02rem;letter-spacing:.005em;color:#1f1d1b;line-height:1.3}
+.dss-tools .lens-card .mc-foot{color:var(--cta);font-weight:700;font-size:.98rem}
+.dss-tools .lens-card .mc-foot:hover{color:var(--tc)}
+
+/* resource type chips: filled pills like the home pathway cards */
+.gn-kind,.rescard .gn-kind,.gx-grid .rescard .gn-kind,.gx-latest .rescard .gn-kind,.gn-card .gn-kind{background:var(--tc);color:#fff;border:0;font-size:.68rem;font-weight:700;letter-spacing:.05em;padding:.32rem .85rem;line-height:1.2}
+.gn-kind::before{display:none}
+.gx-grid .rescard .gn-kind,.gx-latest .rescard .gn-kind{margin-bottom:.15rem}
+
+.gx-latest-head{margin-bottom:1.25rem}
+
+/* Data Repository header: centred title + description, Add Dataset CTA below */
+.repo-head{display:flex;flex-direction:column;align-items:center;gap:1.1rem;margin:0 0 1.5rem;text-align:center}
+.repo-head-txt{max-width:60rem;text-align:center}
+.repo-head .repo-title{font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 .6rem;text-align:center}
+.repo-head .sub{margin:0 auto;text-align:center;max-width:none}
+.repo-add{flex:none;white-space:nowrap;padding:.7rem 1.25rem}
+@media (max-width:700px){.repo-add{width:100%}}
+
+/* DSS tool cards: full-width image, shown whole (2:1) on every card */
+.dss-tools .lens-card .mc-media{height:auto;aspect-ratio:2/1;background-size:cover;background-position:center}
+
+/* responsive safety: grid/flex children may shrink below their content width */
+.gnc{min-width:0}
+@media(max-width:620px){.gnc-grid,.gnv.gnv-plain .gnc-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Thematic theme cards: taller image */
+#thm-grid .mc-media,.lens-grid3 .mc-media{height:15rem}
+@media(max-width:640px){#thm-grid .mc-media,.lens-grid3 .mc-media{height:12.5rem}}
+
+/* carousel on phones/tablets: the map pane fills the full width */
+@media(max-width:820px){.car-pane,.car-pane:only-child{width:100%;max-width:none;margin:0;flex:none}.car-shot{width:100%}}
+
+/* Home pathway card titles: slightly smaller */
+.mod-tile.pw-card .mc-body h3{font-size:1.25rem}
+@media(max-width:640px){.mod-tile.pw-card .mc-body h3{font-size:1.1rem}}
+
+/* ===== One card type system: the same title / description / meta / tag / CTA style on every card ===== */
+:root{--ct-title:1.05rem;--ct-desc:.92rem;--ct-meta:.78rem;--ct-ink:#1f1d1b;--ct-muted:#6f6f6f}
+body .mod-tile.pw-card .mc-body h3,
+body .lens-card .mc-body h3,
+body .wn-card .wn-body h4,
+body .wn-wrap .wn-body h4,
+body .wn-wrap .wn-card:hover h4,
+body .rescard .rb h4,
+body .gn-card .gc-b h4,
+body .gn-row .gn-body h4,
+body .gcard .gbody h4,
+body .gnc .t{
+  font-family:var(--sans);font-weight:800;font-size:var(--ct-title);line-height:1.3;letter-spacing:.01em;text-transform:uppercase;color:var(--ct-ink)}
+/* titles that sit on a coloured bar stay white */
+body .wn-wrap .wn-body h4,body .wn-wrap .wn-card:hover h4{color:#fff}
+body .mod-tile.pw-card .mc-body p,
+body .lens-card .mc-body p,
+body .wn-card .wn-body p,
+body .rescard .rb p,
+body .gn-card .gc-d,
+body .gn-row .gn-desc,
+body .gnc .ab{
+  font-family:var(--sans);font-weight:400;font-size:var(--ct-desc);line-height:1.55;color:var(--ct-muted);text-transform:none;letter-spacing:0}
+body .wn-card .wn-meta,body .gn-card .gc-m,body .gn-row .gn-meta,body .rescard .rf,body .gcard .gm,body .gnc .f{font-size:var(--ct-meta);font-weight:600}
+body .pw-card .pw-cta,body .lens-card .mc-foot,body #thm-grid .mc-foot{font-family:var(--sans);font-weight:700;font-size:.95rem;letter-spacing:0}
+@media(max-width:640px){:root{--ct-title:1rem;--ct-desc:.9rem}}
+
+body .mod-tile.comp.lens-card .mc-body h3,body #thm-grid.mod-grid .mod-tile.comp .mc-body h3{font-family:var(--sans);font-weight:800;font-size:var(--ct-title);line-height:1.3;letter-spacing:.01em;text-transform:uppercase;color:var(--ct-ink)}
+body .mod-tile.comp.lens-card .mc-body p{font-family:var(--sans);font-weight:400;font-size:var(--ct-desc);line-height:1.55;color:var(--ct-muted)}
+
+/* Data Repository title: same style as the Thematic Datasets title */
+.repo-head .repo-title{font-size:clamp(2rem,3.4vw,2.75rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 .9rem;text-align:center}
+.repo-head .repo-title em{font-style:normal;color:var(--green)}
+
+/* Section titles (Pathways to explore, Featured, Latest Update, Latest additions): same serif as the home headline */
+.sec-t h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;color:var(--ink)}
+
+/* ===== Data Analytics page ===== */
+.an-title{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.4vw,2.75rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 .6rem;color:var(--ink)}
+.an-title em{font-style:normal;color:var(--green)}
+.an-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;margin-bottom:1.4rem}
+.an-kpi{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line-2);border-top:4px solid var(--ak);padding:1.15rem 1.25rem 1.2rem;min-width:0}
+.an-ki{flex:none;width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--ak) 14%,#fff);color:var(--ak)}
+.an-ki .svgi{width:1.25rem;height:1.25rem}
+.an-kpi .k{font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted-2)}
+.an-kpi b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,2.6vw,2.4rem);line-height:1.1;margin:.25rem 0 .2rem;color:var(--ink);overflow-wrap:anywhere}
+.an-kpi .d{font-size:.84rem;color:var(--muted)}
+.an-main{display:grid;grid-template-columns:minmax(0,1fr) 20rem;gap:1.4rem;align-items:start}
+.an-card{background:#fff;border:1px solid var(--line-2);min-width:0}
+.an-pad{padding:1.2rem 1.3rem 1.3rem}
+.an-card h3{margin:0;font-family:var(--serif);font-weight:400;font-size:1.3rem;letter-spacing:-.01em;color:var(--ink)}
+.an-src{margin-top:.3rem;font-size:.76rem;font-weight:700;letter-spacing:.04em;color:var(--muted-2);display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.an-chip{background:#cecfa6;color:#3d4a1f;padding:.15rem .55rem;border-radius:999px;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.an-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;padding:1.2rem 1.4rem 1rem}
+.an-tools{display:flex;align-items:center;gap:1rem}
+.an-legend{display:inline-flex;align-items:center;gap:.5rem;font-size:.74rem;font-weight:700;color:var(--muted-2)}
+.an-legend i{width:5.5rem;height:.55rem;border-radius:99px;background:linear-gradient(90deg,rgba(78,124,89,.06),rgba(78,124,89,.62))}
+.an-scroll{overflow-x:auto;border-top:1px solid var(--line-2)}
+.an-t{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:640px}
+.an-t th{background:#eef0dc;color:#3d4a1f;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.85rem 1rem;text-align:center;border-bottom:2px solid #cecfa6;white-space:nowrap}
+.an-t th:first-child{text-align:left;padding-left:1.4rem}
+.an-t td{padding:.62rem 1rem;text-align:center;font-weight:700;color:var(--ink);border-bottom:1px solid #edeae3;border-right:1px solid #fff}
+.an-t td.an-v{text-align:left;padding-left:1.4rem;font-weight:700;white-space:nowrap}
+.an-t td.an-na{color:var(--faint);font-weight:400}
+.an-t tbody tr:hover td:not([style]){background:#f7f5ee}
+.an-t tbody tr:hover td.an-v{background:#f7f5ee}
+.an-t tr.an-top td.an-v{box-shadow:inset 3px 0 0 #d4a24c}
+.an-badge{display:inline-block;margin-left:.45rem;background:#d4a24c;color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:.12rem .45rem;border-radius:99px;vertical-align:middle}
+.an-t td.an-tot{min-width:9rem;text-align:left;border-right:0;background:#fbfaf6}
+.an-tot{display:flex;align-items:center;gap:.7rem}
+.an-t td.an-tot{display:table-cell}
+.an-bar{display:inline-block;vertical-align:middle;width:5.2rem;height:.5rem;background:#e7e5dc;border-radius:99px;overflow:hidden;margin-right:.6rem}
+.an-bar i{display:block;height:100%;background:#507d59;border-radius:99px}
+.an-side{display:flex;flex-direction:column;gap:1.4rem}
+.an-bars{display:flex;flex-direction:column;gap:1rem;margin-top:1.1rem}
+.an-bl{display:flex;justify-content:space-between;gap:.6rem;font-size:.86rem;color:var(--muted);margin-bottom:.35rem}
+.an-bl b{color:var(--ink)}
+.an-bt{height:.6rem;background:#eceae1;border-radius:99px;overflow:hidden}
+.an-bt i{display:block;height:100%;border-radius:99px}
+.an-rank{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-direction:column;gap:.7rem}
+.an-rank li{display:flex;align-items:center;gap:.8rem;font-size:.92rem;padding-bottom:.7rem;border-bottom:1px solid #edeae3}
+.an-rank li:last-child{border-bottom:0;padding-bottom:0}
+.an-n{flex:none;width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;background:#507d59;color:#fff;font-weight:800;font-size:.82rem}
+.an-rank li:nth-child(1) .an-n{background:#d4a24c}
+.an-rn{flex:1;font-weight:700;color:var(--ink)}
+@media(max-width:1100px){.an-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.an-main{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.an-kpis{grid-template-columns:minmax(0,1fr)}.an-head{padding:1rem}.an-tools{width:100%;justify-content:space-between}}
+
+@media(max-width:560px){.an-t{min-width:560px}.an-t th,.an-t td{padding:.55rem .6rem}.an-t th{font-size:.62rem;letter-spacing:.05em}.an-t td.an-v,.an-t th:first-child{position:sticky;left:0;z-index:1;background:#fff;padding-left:.9rem;box-shadow:1px 0 0 #edeae3}.an-t th:first-child{background:#eef0dc}.an-t td.an-v{font-size:.86rem}}
 </style>
 </head>
 <body>
@@ -3268,10 +3456,16 @@ const FEATURE_POOL=[]
 let FEATURED_IDS=['w0','w1'];
 try{var _f=localStorage.getItem('ce_featured'); if(_f){var _ids=JSON.parse(_f).filter(id=>FEATURE_POOL.some(x=>x.id===id)).slice(0,FEATURED_MAX); if(_ids.length===FEATURED_MAX) FEATURED_IDS=_ids;}}catch(e){}
 function featuredItems(){return FEATURED_IDS.map(id=>FEATURE_POOL.find(x=>x.id===id)).filter(Boolean);}
+const SEC_ICO={
+  path:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="28" r="19" fill="none" stroke="#5d8f3f" stroke-width="5"/><circle cx="28" cy="28" r="12" fill="none" stroke="#5d8f3f" stroke-width="2" stroke-dasharray="3 3"/><path d="M28 11l5.5 17-5.5 17-5.5-17z" fill="#d9772f"/><path d="M11 28l17-5.5 17 5.5-17 5.5z" fill="#5d8f3f"/><path d="M42 42l15 15" stroke="#5d8f3f" stroke-width="7" stroke-linecap="round"/></svg>',
+  star:'<svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#5d8f3f" d="M32 3l8 17.6 19.2 2-14.4 12.8 4.2 18.8L32 43.5 15 54.2l4.2-18.8L4.8 22.6l19.2-2z"/></svg>',
+  add:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e3c27a"/><circle cx="32" cy="32" r="16" fill="none" stroke="#5d8f3f" stroke-width="4"/><path d="M32 22v10.5l7 4.5" fill="none" stroke="#243a2a" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 10l1.7 4.6L56.3 16l-4.6 1.7L50 22.3l-1.7-4.6L43.7 16l4.6-1.4z" fill="#fff"/></svg>',
+  upd:'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e3c27a"/><path d="M13.5 30A19 19 0 0 1 46 17.5" fill="none" stroke="#5d8f3f" stroke-width="3" stroke-linecap="round"/><path d="M50.5 34A19 19 0 0 1 18 46.5" fill="none" stroke="#5d8f3f" stroke-width="3" stroke-linecap="round"/><path d="M47 10.5v8h-8M17 53.5v-8h8" fill="none" stroke="#5d8f3f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M23.5 32.5l6.5 6.5 11.5-13.5" fill="none" stroke="#243a2a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+};
 function featuredSection(){
   const items=featuredItems(), n=items.length;
   const cols=n>=4?'g4':n===3?'g3':'g2';
-  return `<div class="between wn-head"><div><h2 class="mb0">Featured</h2><p class="sub">New datasets, maps, dashboards and stories as they are published, alongside platform updates.</p></div>${roleCan('moderate')?'<a class="btn sm" onclick="go(\'#/featured\')">Manage featured</a>':''}</div>
+  return `<div class="between wn-head"><div class="sec-t"><span class="sec-ico">${SEC_ICO.star}</span><div><h2 class="mb0">Featured</h2><p class="sub">New datasets, maps, dashboards and stories as they are published, alongside platform updates.</p></div></div>${roleCan('moderate')?'<a class="btn sm" onclick="go(\'#/featured\')">Manage featured</a>':''}</div>
       <div class="grid ${cols} wn-grid wn-nokind">${items.map(n=>whatsNewCard(n,true)).join("")}</div>`;
 }
 /* Featured page - moderators and admins choose the two cards shown in the home page Featured section */
@@ -3335,7 +3529,7 @@ function ftSave(){
 const LATEST_UPDATES=[
   {kind:"New tool",ic:"<svg class=svgi><use href=#i-sparkles /></svg>",t:"Waterbody performance tool is now live",note:"Check how water bodies perform across seasons and see where restoration is needed most.",when:"12 Nov 2026",who:"Commons Explorer team",href:"https://mahesh89pr.users.earthengine.app/view/waterbody-performance",img:"assets/water-checkdam.jpg"},
   {kind:"New tool",ic:"<svg class=svgi><use href=#i-sparkles /></svg>",t:"Ground Water Monitoring - village status added",note:"Village-level groundwater status with well observations, now part of Decision Support.",when:"05 Nov 2026",who:"Commons Explorer team",href:"https://di.indiaobservatory.org.in/agportal/apps/experiencebuilder/experience/?id=01a0045f73fe427d97418febfb776a3c",img:"assets/photo-4.jpg"},
-  {kind:"New tool",ic:"<svg class=svgi><use href=#i-sparkles /></svg>",t:"Vegetation disturbance and recovery mapping released",note:"Track where vegetation has been disturbed and how quickly it is recovering.",when:"29 Oct 2026",who:"Commons Explorer team",href:"https://mahesh89pr.users.earthengine.app/view/disturbance-recovery-mapping",img:"assets/type-forest.jpg"},
+  {kind:"New tool",ic:"<svg class=svgi><use href=#i-sparkles /></svg>",t:"Vegetation disturbance and recovery mapping released",note:"Track where vegetation has been disturbed and how quickly it is recovering.",when:"29 Oct 2026",who:"Commons Explorer team",href:"https://mahesh89pr.users.earthengine.app/view/disturbance-recovery-mapping",img:"assets/news-vegetation.jpg"},
   {kind:"Platform update",ic:"<svg class=svgi><use href=#i-sparkles /></svg>",t:"Data Repository now sits with Thematic Datasets",note:"Browse the themes and the full catalogue of datasets together on one page.",when:"22 Oct 2026",who:"Commons Explorer team",href:"#/repository",img:"assets/photo-7.jpg"}
 ];
 
@@ -3343,7 +3537,7 @@ const LATEST_UPDATES=[
 function latestUpdate(){
   const many=LATEST_UPDATES.length>4;
   return `<div class="between lu-head">
-      <div><h2 class="mb0">Latest Update</h2><p class="sub">What has changed on Commons Explorer recently.</p></div>
+      <div class="sec-t"><span class="sec-ico">${SEC_ICO.upd}</span><div><h2 class="mb0">Latest Update</h2><p class="sub">What has changed on Commons Explorer recently.</p></div></div>
       ${many?`<div class="lu-arrows"><button type="button" aria-label="Previous updates" onclick="luScroll(-1)">‹</button><button type="button" aria-label="Next updates" onclick="luScroll(1)">›</button></div>`:''}
     </div>
     <div id="lu-scroll" class="${many?'lu-scroll':'grid g4 wn-grid'} wn-nokind">${LATEST_UPDATES.map(whatsNewCard).join("")}</div>`;
@@ -3779,7 +3973,11 @@ function themeResources(t){
   return out;
 }
 let repoView='list';
+let gxView='grid';
+function setGxView(v,btn){gxView=v;const bar=btn.closest('.viewtog');bar.querySelectorAll('button').forEach(b=>{const on=b===btn;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});const g=btn.closest('.gx-results').querySelector('.gx-grid');if(g)g.classList.toggle('is-list',v==='list');}
 function setRepoView(v){repoView=v;render();}
+let repoSort='recent';
+function setRepoSort(v){repoSort=v;render();}
 function gnCard(r,tid,i){
   return `<div class="gn-card" onclick="go('#/resource/${tid}/${i}')">
     <div class="ph-img gc-th">${r.kind==='Document'?'Document cover':'Layer preview \u2014 GeoNode'}</div>
@@ -4085,6 +4283,7 @@ function moduleTiles(){
         <div class="mc-kw" aria-label="Key topics" onclick="event.stopPropagation()">${(MOD_KW[m.id]||[]).slice(0,3).map(k=>`<span>${k}</span>`).join('')}</div>
         <div class="pw-foot"><a class="pw-cta" onclick="event.stopPropagation();${act(m.href)}">Open ${m.name} <span class="mc-arrow">→</span></a></div>
       </div>
+      <span class="pw-bar" aria-hidden="true"></span>
     </article>`).join("")}</div>`;
 }
 
@@ -4240,8 +4439,8 @@ screens.home=()=>shell("#/home",null,`
   <div class="ehero-after"><div class="container">
 
   <section class="section">
-    <h2>Pathways to explore</h2>
-    <p class="sub">Each pathway opens an intermediate navigation page before its detailed views.</p>
+    <div class="sec-t pw-head"><span class="sec-ico">${SEC_ICO.path}</span><div><h2>Pathways to explore</h2>
+    <p class="sub">Each pathway opens an intermediate navigation page before its detailed views.</p></div></div>
     ${moduleTiles()}
   </section>
 
@@ -4332,12 +4531,13 @@ function themeRepo(t){
             <button class="${repoView==='grid'?'on':''}" title="Card view" aria-pressed="${repoView==='grid'}" onclick="setRepoView('grid')"><svg class=svgi><use href=#i-grid /></svg></button>
             <button class="${repoView==='list'?'on':''}" title="List view" aria-pressed="${repoView==='list'}" onclick="setRepoView('list')"><svg class=svgi><use href=#i-menu /></svg></button>
           </span>
-          <label class="gn-sort"><span>Sort</span><select class="wf-in"><option>Most recent</option><option>Most popular</option><option>Title A\u2013Z</option></select><svg class="svgi cv"><use href=#i-chevdown /></svg></label>
+          <label class="gn-sort"><span>Sort</span><select class="wf-in" onchange="setRepoSort(this.value)">${[["recent","Most recent"],["popular","Most popular"],["az","Title A\u2013Z"]].map(o=>`<option value="${o[0]}"${repoSort===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select><svg class="svgi cv"><use href=#i-chevdown /></svg></label>
         </div>
       </div>
-      ${repoView==='grid'
-        ? `<div class="gn-grid">${res.map((r,i)=>gnCard(r,t.id,i)).join("")}</div>`
-        : res.map((r,i)=>gnRow(r,t.id,i)).join("")}
+      ${(()=>{const ord=res.map((r,i)=>i); if(repoSort==='az') ord.sort((a,b)=>res[a].t.localeCompare(res[b].t)); else if(repoSort==='popular') ord.sort((a,b)=>hashStr(res[b].t)%1000-hashStr(res[a].t)%1000);
+        return repoView==='grid'
+        ? `<div class="gn-grid">${ord.map(i=>gnCard(res[i],t.id,i)).join("")}</div>`
+        : ord.map(i=>gnRow(res[i],t.id,i)).join("");})()}
       <div class="row mt16" style="justify-content:space-between;align-items:center">
         <span class="wf-note">Showing 1\u2013${res.length} of ${res.length}</span>
         <div class="row" style="gap:6px"><span class="btn sm">\u2039</span><span class="btn sm primary">1</span><span class="btn sm">2</span><span class="btn sm">\u203a</span></div>
@@ -4401,15 +4601,83 @@ const GX_LATEST=[
   ["FRA potential - Jharkhand","FRA potential - Jharkhand under the Data Repository — coverage, source and method of preparation, attribute schema and known limitations.","Map","admin","https://geonode2.indiaobservatory.org.in/catalogue/#/map/149"],
   ["Our Commons","Our Commons under the Data Repository — coverage, source and method of preparation, attribute schema and known limitations.","Map","admin","https://geonode2.indiaobservatory.org.in/catalogue/#/map/181"]
 ];
+function gxCard(r){return `<div class="rescard" onclick="go('${r[4]}')">
+            <div class="ph-img rth">${r[2].indexOf('Dashboard')>-1?'Dashboard preview — Superset':r[2].indexOf('GeoStory')>-1?'Geo-story preview':'Layer preview — GeoNode'}</div>
+            <div class="rb">
+              <span class="gn-kind" style="--tc:${GX_TC[r[2].split(' ')[0]]||'var(--green)'}">${r[2]}</span>
+              <h4>${r[0]}</h4>
+              <p>${r[1]}</p>
+              <div class="rf"><span class="gx-owner"><span class="pw-av">${r[3].slice(0,2).toUpperCase()}</span>${r[3]}</span><span class="row" style="gap:.5rem;align-items:center"><span class="btn sm" onclick="event.stopPropagation();go('${r[4]}')">View →</span></span></div>
+            </div>
+          </div>`;}
+const GX_PAGE=12;
+let gxShown=GX_RES.length;
+const GX_ALL=(function(){
+  const st=["Rajasthan","Madhya Pradesh","Odisha","Jharkhand","Chhattisgarh","Maharashtra","Karnataka","Andhra Pradesh","Telangana","Tamil Nadu","Gujarat","Uttar Pradesh","Bihar","Assam","Meghalaya","Nagaland","Sikkim","Uttarakhand","Himachal Pradesh"];
+  const tp=[
+    ["Village boundaries","Census village boundaries with codes and names, aligned to the Admin Hierarchy.","Dataset · Vector","#/dataset/ds-08"],
+    ["Water bodies","Mapped ponds, tanks and reservoirs with area and seasonal water presence.","Dataset · Vector","#/dataset/ds-04"],
+    ["Landuse 2015-16","Land Use Land Cover (LULC) maps of an area provide information to help users understand the current landscape.","Dataset · Raster","#/dataset/ds-05"],
+    ["Tree cover change","Annual tree cover loss and gain derived from satellite imagery, 2000 to 2023.","Dataset · Raster","#/dataset/ds-10"],
+    ["Common lands atlas","A map compilation of common land categories, with village and district boundary layers.","Map","#/mapview/water"],
+    ["Forest and pasture map","Forest, pasture and grazing land layers prepared with community validation.","Map","#/mapview/water"],
+    ["Rainfall and drought series","Monthly rainfall and drought indicators, available as a time series per district.","Dataset · Time series","#/dataset/ds-04"],
+    ["Groundwater status","Village-level groundwater levels and recharge estimates from field monitoring.","Dataset · Vector","#/dataset/ds-05"],
+    ["Commons — a geo-story","Narrative walk-through of local common lands, combining maps, charts and photographs.","GeoStory","#/gallery-item/g-06"],
+    ["Land pressure dashboard","Superset dashboard of land pressure and household dependence indicators by district.","Dashboard","#/gallery-item/g-02"],
+    ["Biodiversity records","Species and habitat observations compiled from eBird, GBIF and field surveys.","Dataset · Vector","#/dataset/ds-08"],
+    ["Socio-economic indicators","Census-derived indicators on livelihoods, population and access, by village.","Dataset · Vector","#/dataset/ds-10"]
+  ];
+  const who=["admin","commons-admin","kmenon","psharma","ajoshi","rnair"];
+  const out=[];
+  let n=0;
+  st.forEach(function(S){tp.forEach(function(T){
+    const title=T[2]==='GeoStory'?'Commons of '+S+' \u2014 a geo-story':T[0]==='Landuse 2015-16'?S+' Landuse 2015-16':T[0]+' \u2014 '+S;
+    out.push([title,T[1],T[2],who[n%who.length],T[3]]); n++;
+  });});
+  // interleave so neighbouring cards differ in type and state
+  const lead=GX_RES.slice();
+  const rest=[];for(let i=0;i<out.length;i++){const t=i%tp.length,b=Math.floor(i/tp.length);rest.push(out[((b+t)%st.length)*tp.length+t]);}
+  return lead.concat(rest);
+})();
+let gxSortMode='recent';
+function gxPop(r){return hashStr(r[0])%1000;}
+function gxSorted(){
+  const a=GX_ALL.slice();
+  if(gxSortMode==='old') return a.reverse();
+  if(gxSortMode==='popular') return a.sort((x,y)=>gxPop(y)-gxPop(x));
+  if(gxSortMode==='az') return a.sort((x,y)=>x[0].localeCompare(y[0]));
+  return a;
+}
+function gxSort(mode){
+  gxSortMode=mode;
+  const grid=document.querySelector('.gx-results .gx-grid'); if(!grid) return;
+  grid.innerHTML=gxSorted().slice(0,gxShown).map(gxCard).join('');
+  const inp=document.querySelector('.gx-body .gx-f2s input'); if(inp&&inp.value.trim()) gxSearch(inp);
+}
+function gxLoadMore(){
+  const grid=document.querySelector('.gx-results .gx-grid'); if(!grid) return;
+  const list=gxSorted(), prev=gxShown, next=list.slice(gxShown,gxShown+GX_PAGE);
+  grid.insertAdjacentHTML('beforeend',next.map(gxCard).join(''));
+  gxShown+=next.length;
+  const done=gxShown>=GX_ALL.length;
+  const btn=document.getElementById('gx-more'), end=document.getElementById('gx-end'), sh=document.getElementById('gx-shown');
+  if(btn) btn.hidden=done; if(end) end.hidden=!done;
+  if(sh) sh.textContent='Showing '+gxShown+' of '+GX_ALL.length;
+  const inp=document.querySelector('.gx-body .gx-f2s input'); if(inp&&inp.value.trim()) gxSearch(inp);
+  const first=grid.children[prev]; if(first&&first.scrollIntoView) first.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
 function gxOpen(href){ href.indexOf('http')===0 ? window.open(href,'_blank') : go(href); }
 
 /* GeoNode catalogue — used by Data Repository and by Explore Other Layers */
-const GX_TC={"All":"var(--green)","Datasets":"var(--c-browse)","Dataset":"var(--c-browse)","Maps":"var(--c-mapstudio)","Map":"var(--c-mapstudio)","GeoStories":"var(--c-gallery)","GeoStory":"var(--c-gallery)","Dashboards":"var(--c-analytics)","Dashboard":"var(--c-analytics)"};
+const GX_TC={"All":"#507d59","Datasets":"#538997","Dataset":"#538997","Maps":"#c76b49","Map":"#c76b49","GeoStories":"#daaa59","GeoStory":"#daaa59","Dashboards":"#7a8c3a","Dashboard":"#7a8c3a"};
 function gxCatalogue(tab,opts){
   opts=opts||{};
   const tabs=opts.tabs||["Data","Maps","GeoStories","Dashboards","Featured"];
   tab=tab||tabs[0];
   const count=opts.count||'236';
+  gxShown=GX_RES.length;
+  gxSortMode='recent';
   const route=opts.route||'#/repository';
   return `
     ${opts.hideTabs?'':`<div class="gx-tabs mt24">
@@ -4443,29 +4711,25 @@ function gxCatalogue(tab,opts){
         <div class="gx-bar">
           <span class="gx-count"><b>${count}</b> resources</span>
           <span class="gn-tools">
-            <span class="viewtog"><button class="on" title="Card view"><svg class=svgi><use href=#i-grid /></svg></button><button title="List view" onclick="toast('List view')"><svg class=svgi><use href=#i-menu /></svg></button></span>
-            <label class="gn-sort"><span>Sort</span><select class="wf-in"><option>Most recent</option><option>Less recent</option><option>Most popular</option><option>Title A–Z</option></select><svg class="svgi cv"><use href=#i-chevdown /></svg></label>
+            <span class="viewtog"><button class="${gxView==='grid'?'on':''}" title="Card view" aria-pressed="${gxView==='grid'}" onclick="setGxView('grid',this)"><svg class=svgi><use href=#i-grid /></svg></button><button class="${gxView==='list'?'on':''}" title="List view" aria-pressed="${gxView==='list'}" onclick="setGxView('list',this)"><svg class=svgi><use href=#i-menu /></svg></button></span>
+            <label class="gn-sort"><span>Sort</span><select class="wf-in" onchange="gxSort(this.value)">${[["recent","Most recent"],["old","Less recent"],["popular","Most popular"],["az","Title A–Z"]].map(o=>`<option value="${o[0]}"${gxSortMode===o[0]?" selected":""}>${o[1]}</option>`).join("")}</select><svg class="svgi cv"><use href=#i-chevdown /></svg></label>
           </span>
         </div>
-        <div class="grid g2 gx-grid">
-          ${GX_RES.map(r=>`<div class="rescard" onclick="go('${r[4]}')">
-            <div class="ph-img rth">${r[2].indexOf('Dashboard')>-1?'Dashboard preview — Superset':r[2].indexOf('GeoStory')>-1?'Geo-story preview':'Layer preview — GeoNode'}</div>
-            <div class="rb">
-              <span class="gn-kind" style="--tc:${GX_TC[r[2].split(' ')[0]]||'var(--green)'}">${r[2]}</span>
-              <h4>${r[0]}</h4>
-              <p>${r[1]}</p>
-              <div class="rf"><span class="gx-owner"><span class="pw-av">${r[3].slice(0,2).toUpperCase()}</span>${r[3]}</span><span class="row" style="gap:.5rem;align-items:center"><span class="btn sm" onclick="event.stopPropagation();go('${r[4]}')">View →</span></span></div>
-            </div>
-          </div>`).join("")}
+        <div class="grid g2 gx-grid${gxView==='list'?' is-list':''}">
+          ${gxSorted().slice(0,gxShown).map(gxCard).join("")}
         </div>
-        <div class="row mt16" style="justify-content:center"><a class="btn" onclick="toast('Load more resources')">Load more</a></div>
+        <div class="gx-more">
+          <span class="wf-note" id="gx-shown">Showing ${Math.min(gxShown,GX_ALL.length)} of ${count}</span>
+          <a class="btn" id="gx-more" onclick="gxLoadMore()"${gxShown>=GX_ALL.length?' hidden':''}>Load more</a>
+          <span class="wf-note" id="gx-end"${gxShown>=GX_ALL.length?'':' hidden'}>You have reached the end of the list.</span>
+        </div>
       </div>
     </div>
 `;
 }
 function gxLatestCards(){
   return `<section class="gx-latest">
-    <h2 class="repo-title" style="margin:0 0 1rem">Latest additions</h2>
+    <div class="sec-t gx-latest-head"><span class="sec-ico">${SEC_ICO.add}</span><h2>Latest additions</h2></div>
     <div class="gx-latest-grid">${GX_LATEST.map((r,i)=>`<div class="rescard" onclick="gxOpen('${r[4]}')">
       <div class="ph-img rth">Layer preview — GeoNode</div>
       <div class="rb">
@@ -4502,8 +4766,12 @@ screens.explore=(p)=>shell("#/thematic",[{label:"Home",href:"#/home"},{label:"Th
 /* Data Repository now lives below the themes on the Thematic Datasets page */
 function repositorySection(p){
   return `<section class="section repo-section" id="data-repository" style="scroll-margin-top:4.5rem;padding-top:3.5rem;padding-bottom:14px;border-top:1px solid var(--line)">
-    <h2 class="repo-title" style="font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 .6rem;text-align:center">Data <em>Repository</em></h2>
-    <p class="sub" style="max-width:60rem;margin:0 auto 1.25rem;text-align:center">A centralised hub for storing, organising and accessing datasets on natural and socio-ecological commons - spatial and non-spatial datasets, across geographies and common types.</p>
+    <div class="repo-head">
+      <div class="repo-head-txt">
+        <h2 class="repo-title">Data <em>Repository</em></h2>
+        <p class="sub">A centralised hub for storing, organising and accessing datasets on natural and socio-ecological commons - spatial and non-spatial datasets, across geographies and common types.</p>
+      </div>
+    </div>
     ${gxCatalogue(p&&p.tab,{hideTabs:true})}
   </section>`;
 }
@@ -4839,7 +5107,7 @@ function submitUpload(){
 screens.insights=()=>shell("#/insights",[{label:"Home",href:"#/home"},{label:"Commons Insights"}],`
   ${pageBanner({img:"assets/photo-4.jpg",alt:"A farmer ploughing a flooded field with bullocks",pos:"center 55%",title:"Commons Insights",desc:"Geospatial analytical tools to understand and manage common resources through satellite data. Analyse commons using built-in tools or upload your data and share insights."})}
   <section class="section" style="padding-top:3rem">
-    <div class="grid g2 mod-grid">
+    <div class="grid g2 mod-grid dss-tools">
       ${lensCard({tc:"var(--c-mapstudio)",img:"assets/photo-3.jpg",tag:"",name:"Map Studio",kw:["Map creation","Geospatial layers","Publish maps"],meta:"GeoNode · GeoServer tools · sign-in for AI reports",desc:"Create, style, manage and publish geospatial data and maps — filters, area calculation, thematic comparison, zonal statistics and AI-assisted reports.",cta:"Open Map Studio",click:"goGated('#/mapstudio','Map Studio')"})}
       ${lensCard({tc:"var(--c-gallery)",img:"assets/ill-hero.jpg",tag:"",name:"Gallery of User generated Content",kw:["User maps","Dashboards","Data stories"],meta:"Sign-in required",desc:"Browse and publish maps, dashboards and narrative stories contributed by the community, in one interpretable format.",cta:"Browse the Gallery",click:"goGated('#/gallery','Gallery')"})}
     </div>
@@ -4895,6 +5163,7 @@ screens.mapstudio=()=>shell("#/insights",[{label:"Home",href:"#/home"},{label:"C
   <section class="section" style="padding-bottom:14px">
     <div class="between">
       <div><h2 class="mb0" style="font-size:24px">Map Studio</h2></div>
+      <a class="btn primary" href="${GEONODE_URL}" target="_blank" rel="noopener"><svg class=svgi><use href=#i-plus /></svg> Add Dataset</a>
     </div>
     <p class="sub">A technical workspace for creating, styling, managing and publishing geospatial data and maps, built on GeoNode and GeoServer. Datasets are prepared here before appearing in atlases, dashboards and the gallery.</p>
   </section>
@@ -5063,38 +5332,57 @@ const PIVOT_ROWS=[["Baniyagaon",2,5,6,0],["Barada","","",0,0],["Bhetasi Ba Bhag"
 function heat(v){ if(v==='')return ''; const n=Math.min(10,Number(v)); const a=(n/10*0.55).toFixed(2); return `background:rgba(78,124,89,${a})`; }
 const PIVOT_SECTIONS=["Collective Action","Control Over Resources","Leadership","Women's Participation"];
 screens.analytics=()=>{
+  const num=v=>v===''?null:Number(v);
   const vals=PIVOT_ROWS.flatMap(r=>r.slice(1)).filter(v=>v!=='').map(Number);
   const avg=(vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(1);
-  const totals=PIVOT_ROWS.map(r=>[r[0],r.slice(1).filter(v=>v!=='').reduce((a,b)=>a+Number(b),0)]);
-  const top=totals.reduce((a,b)=>b[1]>a[1]?b:a);
+  const rows=PIVOT_ROWS.map(r=>({n:r[0],v:r.slice(1).map(num),t:r.slice(1).filter(v=>v!=='').reduce((a,b)=>a+Number(b),0)}));
+  const maxT=Math.max(...rows.map(r=>r.t));
+  const top=rows.reduce((a,b)=>b.t>a.t?b:a);
+  const secAvg=PIVOT_SECTIONS.map((n,i)=>{const c=rows.map(r=>r.v[i]).filter(v=>v!==null);return {n,a:c.reduce((x,y)=>x+y,0)/c.length};});
+  const secMax=Math.max(...secAvg.map(x=>x.a));
+  const top3=rows.slice().sort((x,y)=>y.t-x.t).slice(0,3);
+  const ico=id=>`<svg class=svgi><use href=#${id} /></svg>`;
+  const cell=v=>v===null?'<td class="an-na">–</td>':`<td style="${heat(v)}">${v}</td>`;
   return shell("#/insights",[{label:"Home",href:"#/home"},{label:"Commons Insights",href:"#/insights"},{label:"Data Analytics"}],`
   <section class="section" style="padding-bottom:14px">
-    <div class="between">
-      <div><h2 class="mb0" style="font-size:24px">Data Analytics</h2></div>
-    </div>
+    <h2 class="an-title">Data <em>Analytics</em></h2>
     <p class="sub">Explore tabular, indicator-based and time-series data through Apache Superset dashboards, charts and comparative metrics.</p>
   </section>
   <section class="section" style="padding-top:0">
-    <div class="grid g4 mb16">
-      <div class="kpi"><div class="k">Villages tracked</div><b>${PIVOT_ROWS.length}</b><div class="d">In this dashboard</div></div>
-      <div class="kpi"><div class="k">Sections scored</div><b>${PIVOT_SECTIONS.length}</b><div class="d">Per village, 0–10 scale</div></div>
-      <div class="kpi"><div class="k">Average score</div><b>${avg}</b><div class="d">Across all sections</div></div>
-      <div class="kpi"><div class="k">Top performer</div><b>${top[0]}</b><div class="d">Highest combined score · ${top[1]}</div></div>
+    <div class="an-kpis">
+      <div class="an-kpi" style="--ak:#507d59"><span class="an-ki">${ico('i-landmark')}</span><div><div class="k">Villages tracked</div><b>${rows.length}</b><div class="d">In this dashboard</div></div></div>
+      <div class="an-kpi" style="--ak:#bd531a"><span class="an-ki">${ico('i-barchart')}</span><div><div class="k">Sections scored</div><b>${PIVOT_SECTIONS.length}</b><div class="d">Per village, 0–10 scale</div></div></div>
+      <div class="an-kpi" style="--ak:#8a8c35"><span class="an-ki">${ico('i-trend')}</span><div><div class="k">Average score</div><b>${avg}</b><div class="d">Across all sections</div></div></div>
+      <div class="an-kpi" style="--ak:#d4a24c"><span class="an-ki">${ico('i-star')}</span><div><div class="k">Top performer</div><b>${top.n}</b><div class="d">Highest combined score · ${top.t}</div></div></div>
     </div>
-    <div class="panel">
-      <div class="between" style="align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:.6rem">
-        <div><b>Village Wise Section Score</b><div class="wf-note">Superset · pivot table · public.Village Wise Section Score</div></div>
-        <div class="row" style="gap:.9rem;align-items:center">
-          <span class="row" style="gap:.4rem;align-items:center;font-size:.72rem;color:var(--muted-2)">Low<span style="width:70px;height:8px;background:linear-gradient(90deg,rgba(78,124,89,.05),rgba(78,124,89,.6));display:inline-block;border:1px solid var(--line)"></span>High</span>
-          <a class="btn sm" onclick="go('#/gallery')">Open in Gallery</a>
+    <div class="an-main">
+      <div class="an-card an-table">
+        <div class="an-head">
+          <div><h3>Village Wise Section Score</h3><div class="an-src"><span class="an-chip">Superset</span> Pivot table · public.Village Wise Section Score</div></div>
+          <div class="an-tools">
+            <span class="an-legend">Low<i></i>High</span>
+            <a class="btn sm" onclick="go('#/gallery')">Open in Gallery</a>
+          </div>
+        </div>
+        <div class="an-scroll">
+          <table class="an-t">
+            <thead><tr><th>Village</th>${PIVOT_SECTIONS.map(x=>`<th>${x}</th>`).join('')}<th class="an-tt">Total</th></tr></thead>
+            <tbody>${rows.map(r=>`<tr${r.n===top.n?' class="an-top"':''}><td class="an-v">${r.n}${r.n===top.n?' <span class="an-badge">Top</span>':''}</td>${r.v.map(cell).join('')}<td class="an-tot"><span class="an-bar"><i style="width:${Math.round(r.t/maxT*100)}%"></i></span><b>${r.t}</b></td></tr>`).join('')}</tbody>
+          </table>
         </div>
       </div>
-      <div class="tblwrap">
-        <table class="mtable pivot-num">
-          <thead><tr><th>Village</th><th>Collective Action</th><th>Control Over Resources</th><th>Leadership</th><th>Women's Participation</th></tr></thead>
-          <tbody>${PIVOT_ROWS.map(r=>`<tr><td><b>${r[0]}</b></td><td style="${heat(r[1])}">${r[1]===''?'–':r[1]}</td><td style="${heat(r[2])}">${r[2]===''?'–':r[2]}</td><td style="${heat(r[3])}">${r[3]===''?'–':r[3]}</td><td style="${heat(r[4])}">${r[4]===''?'–':r[4]}</td></tr>`).join("")}</tbody>
-        </table>
-      </div>
+      <aside class="an-side">
+        <div class="an-card an-pad">
+          <h3>Average by section</h3>
+          <div class="an-src">Mean score across ${rows.length} villages</div>
+          <div class="an-bars">${secAvg.map((x,i)=>`<div class="an-brow"><div class="an-bl"><span>${x.n}</span><b>${x.a.toFixed(1)}</b></div><div class="an-bt"><i style="width:${Math.round(x.a/10*100)}%;background:${['#507d59','#bd531a','#8a8c35','#d4a24c'][i]}"></i></div></div>`).join('')}</div>
+        </div>
+        <div class="an-card an-pad">
+          <h3>Top three villages</h3>
+          <div class="an-src">By combined score</div>
+          <ol class="an-rank">${top3.map((r,i)=>`<li><span class="an-n">${i+1}</span><span class="an-rn">${r.n}</span><b>${r.t}</b></li>`).join('')}</ol>
+        </div>
+      </aside>
     </div>
   </section>
 `);};
@@ -5227,11 +5515,11 @@ screens['gallery-item']=(p)=>{
 screens.dss=()=>shell("#/dss",[{label:"Home",href:"#/home"},{label:"Decision Support System"}],`
   ${pageBanner({img:"assets/photo-2.jpg",pos:"center 48%",title:"Decision Support System",desc:"Get conservation action plans based on status, needs and potential interventions."})}
   <section class="section" style="padding-top:3rem">
-    <div class="grid g2 mod-grid">
-      ${lensCard({tc:"var(--c-waterbody)",img:"assets/photo-4.jpg",tag:"",name:"Waterbody performance",kw:["Water bodies","Performance rating","Water conservation"],meta:"Foundation for Ecological Security",desc:"Good / moderate / poor performance of water bodies, to prioritise which ones need repair or restoration first.",cta:"Open the Waterbody performance tool",click:"window.open('https://mahesh89pr.users.earthengine.app/view/waterbody-performance','_blank','noopener')"})}
-      ${lensCard({tc:"var(--c-lulc)",img:"assets/photo-7.jpg",tag:"",name:"Landcover analysis",kw:["Land cover","Change detection","Forest cover"],meta:"Foundation for Ecological Security",desc:"Land-use / land-cover change detection across forests and revenue lands, to track what's shifting and where.",cta:"Open the Landcover analysis tool",click:"window.open('https://land-cover-analysis.streamlit.app/','_blank','noopener')"})}
-      ${lensCard({tc:"var(--c-groundwater)",img:"assets/water-groundwater.jpg",tag:"",name:"Ground Water Monitoring — Village Status",kw:["Groundwater","Well observations","Village status"],meta:"Foundation for Ecological Security",desc:"Village-level groundwater monitoring status, to see where wells are holding up and where levels are falling.",cta:"Open the Ground Water Monitoring tool",click:"window.open('https://di.indiaobservatory.org.in/agportal/apps/experiencebuilder/experience/?id=01a0045f73fe427d97418febfb776a3c','_blank','noopener')"})}
-      ${lensCard({tc:"var(--c-biomass)",img:"assets/type-forest.jpg",tag:"",name:"Vegetation Disturbance and Recovery Mapping",kw:["Vegetation recovery","Disturbance mapping","Forest health"],meta:"Foundation for Ecological Security",desc:"Maps where vegetation has been disturbed and how it is recovering over time.",cta:"Open the Vegetation Disturbance tool",click:"window.open('https://mahesh89pr.users.earthengine.app/view/disturbance-recovery-mapping','_blank','noopener')"})}
+    <div class="grid g2 mod-grid dss-tools">
+      ${lensCard({tc:"var(--c-waterbody)",img:"assets/dss-waterbody.jpg",tag:"",name:"Waterbody performance",kw:["Water bodies","Performance rating","Water conservation"],meta:"Foundation for Ecological Security",desc:"Good / moderate / poor performance of water bodies, to prioritise which ones need repair or restoration first.",cta:"Open the Waterbody performance tool",click:"window.open('https://mahesh89pr.users.earthengine.app/view/waterbody-performance','_blank','noopener')"})}
+      ${lensCard({tc:"var(--c-lulc)",img:"assets/photo-8.jpg",tag:"",name:"Landcover analysis",kw:["Land cover","Change detection","Forest cover"],meta:"Foundation for Ecological Security",desc:"Land-use / land-cover change detection across forests and revenue lands, to track what's shifting and where.",cta:"Open the Landcover analysis tool",click:"window.open('https://land-cover-analysis.streamlit.app/','_blank','noopener')"})}
+      ${lensCard({tc:"var(--c-groundwater)",img:"assets/water-checkdam.jpg",tag:"",name:"Ground Water Monitoring — Village Status",kw:["Groundwater","Well observations","Village status"],meta:"Foundation for Ecological Security",desc:"Village-level groundwater monitoring status, to see where wells are holding up and where levels are falling.",cta:"Open the Ground Water Monitoring tool",click:"window.open('https://di.indiaobservatory.org.in/agportal/apps/experiencebuilder/experience/?id=01a0045f73fe427d97418febfb776a3c','_blank','noopener')"})}
+      ${lensCard({tc:"var(--c-biomass)",img:"assets/photo-7.jpg",tag:"",name:"Vegetation Disturbance and Recovery Mapping",kw:["Vegetation recovery","Disturbance mapping","Forest health"],meta:"Foundation for Ecological Security",desc:"Maps where vegetation has been disturbed and how it is recovering over time.",cta:"Open the Vegetation Disturbance tool",click:"window.open('https://mahesh89pr.users.earthengine.app/view/disturbance-recovery-mapping','_blank','noopener')"})}
     </div>
   </section>
 `);
@@ -5881,11 +6169,11 @@ screens.uploads=(p)=>{
   const rows=all.filter(r=>tab==='All'||r[4]===tab);
   return accountShell('uploads',[{label:"Home",href:"#/home"},{label:"My Uploads &amp; Credits"}],`
     <div class="between up-head"><div><h2 class="mb0" style="margin-top:0;font-size:22px">My Uploads &amp; Credits</h2><p class="muted" style="margin:6px 0 0">A record of everything you have contributed, with attribution and review status.</p></div>
-      <div class="row" style="gap:.6rem;flex-wrap:wrap"><a class="btn" onclick="openStoryModal()"><svg class=svgi><use href=#i-book /></svg> Create a story</a><a class="btn primary" onclick="openUploadModal()">＋ Upload dataset</a></div></div>
+      <div class="row" style="gap:.6rem;flex-wrap:wrap"><a class="btn" onclick="openStoryModal()"><svg class=svgi><use href=#i-book /></svg> Create a story</a><a class="btn primary" href="${GEONODE_URL}" target="_blank" rel="noopener"><svg class=svgi><use href=#i-plus /></svg> Add Dataset</a></div></div>
     <div class="tabs-c">${tabs.map(t=>`<span class="tab-c ${tab===t[0]?'active':''}" onclick="go('#/uploads${t[0]==='All'?'':'?tab='+encodeURIComponent(t[0])}')">${t[0]} <span class="cnt">${t[1]}</span></span>`).join("")}</div>
     <div class="up-tools">
       <label class="up-search"><svg class=svgi><use href=#i-search /></svg><input id="up-q" type="search" placeholder="Search your contributions" oninput="upFilter()" autocomplete="off"></label>
-      <div class="up-types" id="up-types">${["All","Dataset","Map","Dashboard","Story"].map((t,i)=>`<button type="button" class="${i?'':'on'}" data-t="${t}" onclick="upType(this)">${t}</button>`).join("")}</div>
+      <div class="up-types" id="up-types">${["All","Dataset","Story"].map((t,i)=>`<button type="button" class="${i?'':'on'}" data-t="${t}" onclick="upType(this)">${t}</button>`).join("")}</div>
     </div>
     <div class="up-list" id="up-list">
       ${rows.length?(UP_ROWS=rows,rows).map((r,ri)=>{const ty=UP_TYPE[r[0]]||UP_TYPE.Dataset; return `<div class="up-row" data-title="${storyEsc(r[1].toLowerCase())}" data-type="${r[0]}" onclick="go('#/myupload?id='+encodeURIComponent('${myUploadId(r)}'))">
