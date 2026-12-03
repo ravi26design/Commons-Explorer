@@ -3328,6 +3328,113 @@ body .mod-tile.comp.lens-card .mc-body p{font-family:var(--sans);font-weight:400
 @media(max-width:560px){.an-kpis{grid-template-columns:minmax(0,1fr)}.an-head{padding:1rem}.an-tools{width:100%;justify-content:space-between}}
 
 @media(max-width:560px){.an-t{min-width:560px}.an-t th,.an-t td{padding:.55rem .6rem}.an-t th{font-size:.62rem;letter-spacing:.05em}.an-t td.an-v,.an-t th:first-child{position:sticky;left:0;z-index:1;background:#fff;padding-left:.9rem;box-shadow:1px 0 0 #edeae3}.an-t th:first-child{background:#eef0dc}.an-t td.an-v{font-size:.86rem}}
+
+/* ===== Map Studio: live map viewer carousel ===== */
+.carousel.rc{border:1px solid var(--line-2);background:#fff;overflow:hidden}
+.rc-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1rem 1.4rem;border-bottom:1px solid var(--line-2);background:#fff}
+.rc-lbl{display:flex;align-items:center;gap:.8rem;min-width:0}
+.rc-lbl b{display:block;font-family:var(--serif);font-weight:400;font-size:1.25rem;letter-spacing:-.01em;color:var(--ink);line-height:1.2}
+.rc-lbl span:not(.rc-ico){display:block;font-size:.82rem;color:var(--muted)}
+.rc-ico{flex:none;width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;background:#e6efe0;color:#507d59}
+.rc-ico .svgi{width:1.2rem;height:1.2rem}
+.rc-tabs.car-dots{padding:.3rem;border:1px solid var(--line-2);border-radius:999px;background:#f7f5ee;gap:.2rem;justify-content:flex-start}
+.car-dot.rc-tab{width:auto;height:auto;border-radius:999px;background:transparent;padding:.5rem 1.05rem;font-size:.84rem;font-weight:700;color:var(--muted);font-family:var(--sans);transition:background .2s,color .2s}
+.car-dot.rc-tab:hover{color:var(--ink)}
+.car-dot.rc-tab.on{background:#507d59;color:#fff;width:auto;border-radius:999px;box-shadow:0 6px 14px -8px rgba(80,125,89,.9)}
+.rc-slide{padding:1.2rem 1.4rem 1.5rem;background:#f4f3ec}
+.rc-sh{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:.9rem}
+.rc-eyebrow{display:block;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8a8c35;margin-bottom:.2rem}
+.rc-sh h4{margin:0;font-family:var(--serif);font-weight:400;font-size:1.6rem;letter-spacing:-.015em;color:var(--ink)}
+.rc-frame{background:#fff;border:1px solid var(--line-2);box-shadow:0 22px 40px -30px rgba(74,66,62,.55);overflow:hidden}
+.carousel.rc .car-nav{top:calc(50% + 2.6rem);box-shadow:0 10px 22px -10px rgba(74,66,62,.55)}
+.carousel.rc .car-nav.prev{left:.6rem}.carousel.rc .car-nav.next{right:.6rem}
+@media(max-width:700px){.rc-top{padding:.9rem 1rem}.rc-tabs.car-dots{width:100%;overflow-x:auto}.rc-slide{padding:1rem}.rc-sh{align-items:flex-start;flex-direction:column;gap:.6rem}.rc-sh h4{font-size:1.35rem}.rc-lbl span:not(.rc-ico){display:none}.carousel.rc .car-nav{display:none}}
+
+@media(max-width:820px){.rc .gnv-side{display:none}.rc .gnv-canvas{min-height:24rem}}
+
+/* ===== Map Analysis Expert: visual refresh ===== */
+.mae-head{align-items:flex-end;margin-bottom:1.3rem}
+.mae-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.6vw,2.2rem);letter-spacing:-.015em;margin:0 0 .35rem;color:var(--ink)}
+.mae-title::after{content:"";display:block;width:3rem;height:4px;background:#bd531a;margin-top:.55rem}
+.mae-chip{background:#e6efe0;border-color:#c5d9bf;color:#3e6a49;font-weight:700}
+.mae{grid-template-columns:23rem minmax(0,1fr);border:1px solid var(--line-2);box-shadow:0 30px 60px -44px rgba(74,66,62,.55)}
+.mae-l{background:#f4f3ec;padding:1.3rem;gap:1rem;position:relative}
+.mae-step{border:1px solid var(--line-2);box-shadow:0 12px 24px -20px rgba(74,66,62,.5)}
+.mae-sh{padding:.8rem 1rem;background:#fff}
+.mae-sh .n{background:#507d59;width:1.65rem;height:1.65rem;box-shadow:0 0 0 4px #e6efe0}
+.mae-sh b{font-size:.95rem}
+.mae-drop{position:relative;background:#e9e7de;padding:.55rem}
+.mae-drop .ph-img{border:1px dashed #b9b6a6!important;min-height:11rem!important}
+.mae-ups button{font-weight:700;border-radius:0;border-color:var(--line-2)}
+.mae-sb select.wf-in{border-radius:0;border:1px solid var(--line-2);background-color:#fff;font-weight:600;color:var(--ink)}
+.mae-go{padding:1.05rem 1rem;font-size:1.02rem;font-weight:800;border-radius:0;letter-spacing:.01em}
+.mae-r{padding:1.4rem 1.75rem 1.8rem;background:#fff}
+.mae-tabs{background:#f4f3ec;border-color:var(--line-2);padding:.3rem}
+.mae-tab{padding:.55rem 1.15rem;font-weight:700}
+.mae-tab.on{background:#507d59}
+.mae-hint{border-radius:0;background:#f0f5ea;border:1px dashed #b4cdaa;color:#3e6a49;font-weight:600}
+.mae-out{border:1px solid var(--line-2);border-top:4px solid #507d59;padding:1.4rem 1.5rem 1.5rem;background:#fff;box-shadow:0 22px 40px -34px rgba(74,66,62,.5)}
+.mae-oh{align-items:flex-end;padding-bottom:1.2rem}
+.mae-kicker{display:inline-block;background:#cecfa6;color:#3d4a1f;padding:.2rem .65rem;border-radius:999px;font-size:.66rem;letter-spacing:.1em}
+.mae-out h4{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.4vw,2.1rem);letter-spacing:-.015em;margin:.5rem 0 .6rem;color:var(--ink)}
+.mae-meta{gap:.5rem;flex-wrap:wrap}
+.mae-meta i{display:none}
+.mae-meta span{background:#f4f3ec;border:1px solid var(--line-2);padding:.22rem .7rem;border-radius:999px;font-weight:700;font-size:.76rem;color:var(--muted)}
+.mae-lead{font-size:1rem;padding:.9rem 1.1rem;background:#fbfaf6;border-left:3px solid #d4a24c;margin:1.2rem 0}
+.mae-card{border:1px solid var(--line-2);padding:0;margin-bottom:1rem;overflow:hidden}
+.mae-card h5{margin:0;padding:.85rem 1.15rem;background:#eef0dc;border-bottom:2px solid #cecfa6;font-size:1rem;font-weight:800;color:#2f3a18}
+.mae-card h5 .n{background:#507d59;border:0;color:#fff;width:1.6rem;height:1.6rem}
+.mae-card ul{padding:.25rem 1.15rem .35rem}
+.mae-card li{grid-template-columns:10rem minmax(0,1fr);padding:.8rem 0}
+.mae-card li b{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a8c35;padding-top:.2rem}
+.mae-card li span{color:#4a423e;font-size:.93rem}
+.mae-note{background:#fdf6e7;border-left-color:#d4a24c}
+.mae-kpi{border-top:3px solid #507d59}
+@media(max-width:1000px){.mae{grid-template-columns:minmax(0,1fr)}.mae-l{border-right:0;border-bottom:1px solid var(--line-2)}}
+@media(max-width:700px){.mae-r{padding:1rem}.mae-out{padding:1rem}.mae-card li{grid-template-columns:minmax(0,1fr);gap:.15rem}.mae-head{align-items:flex-start;flex-direction:column}}
+
+/* ===== Map Analysis Expert · Q&A tab: chat window with the composer pinned to the bottom ===== */
+#mae-p-qa.on{display:flex;flex-direction:column;height:38rem;max-height:80vh}
+#mae-p-qa .mae-lead{flex:none;margin:0 0 1rem;padding:.8rem 1.1rem;font-size:.92rem}
+#mae-p-qa .mae-chat{flex:1;min-height:0;max-height:none;background:#f4f3ec;border:1px solid var(--line-2);padding:1.2rem 1.2rem 1rem;gap:1rem;scroll-behavior:smooth}
+#mae-p-qa .mae-q{background:#507d59;border-radius:1.1rem 1.1rem .25rem 1.1rem;padding:.7rem 1.05rem;font-weight:600;box-shadow:0 10px 18px -14px rgba(80,125,89,.9)}
+#mae-p-qa .mae-a>div{background:#fff;border:1px solid var(--line-2);border-radius:1.1rem 1.1rem 1.1rem .25rem;color:#4a423e;padding:.75rem 1.05rem;box-shadow:0 10px 18px -16px rgba(74,66,62,.6)}
+#mae-p-qa .mae-av{background:#507d59;border-color:#507d59;color:#fff;width:2rem;height:2rem;box-shadow:0 0 0 4px #e6efe0}
+#mae-p-qa .mae-sugg{flex:none;margin:1rem 0 .7rem;align-items:center}
+#mae-p-qa .mae-sugg::before{content:"Try asking";font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8a8c35;margin-right:.3rem}
+#mae-p-qa .mae-sugg button{background:#fff;border-color:#cdd5c0;color:#3e6a49;font-weight:700;padding:.4rem .9rem}
+#mae-p-qa .mae-ask{flex:none;gap:.5rem;align-items:center;background:#fff;border:1px solid #b9c7ad;padding:.4rem .4rem .4rem .5rem;box-shadow:0 18px 30px -24px rgba(74,66,62,.6)}
+#mae-p-qa .mae-ask:focus-within{border-color:#507d59;box-shadow:0 0 0 3px rgba(80,125,89,.15)}
+#mae-p-qa .mae-ask input.wf-in{border:0;box-shadow:none;background:transparent;padding:.7rem .8rem;font-size:.95rem;outline:none}
+#mae-p-qa .mae-ask .btn{padding:.75rem 1.4rem;border-radius:0;font-weight:800}
+@media(max-width:700px){#mae-p-qa.on{height:34rem}#mae-p-qa .mae-ask .btn{padding:.7rem 1rem}}
+
+/* Q&A: composer sits at the very bottom of the panel */
+.mae-r{display:flex;flex-direction:column}
+.mae-r>.mae-tabs{align-self:flex-start}
+.mae-r>.mae-pane.on{flex:1 1 auto;min-width:0}
+#mae-p-qa.on{height:auto;max-height:none;min-height:34rem}
+#mae-p-qa .mae-chat{flex:1 1 0;min-height:16rem}
+@media(max-width:1000px){#mae-p-qa .mae-chat{flex:none;height:24rem}#mae-p-qa.on{min-height:0}}
+
+/* Map Analysis Expert: no outer box, the steps and the report sit directly on the page */
+.mae{border:0;box-shadow:none;background:transparent;overflow:visible;gap:2rem}
+.mae-l{background:transparent;border-right:0;border-bottom:0;padding:0}
+.mae-r{background:transparent;padding:0}
+@media(max-width:1000px){.mae{gap:1.5rem}.mae-l{border-bottom:0}}
+
+/* Usage report: grouped blocks sit in cards */
+.mae-ucard{background:#fff;border:1px solid var(--line-2);border-top:3px solid #507d59;padding:1.1rem 1.3rem 1.2rem;margin-top:1rem;box-shadow:0 18px 30px -26px rgba(74,66,62,.5)}
+.mae-ucard .mae-sub{margin:0 0 .9rem}
+.mae-ucard .tblwrap{border:0;box-shadow:none}
+.mae-ucard .mae-bar{padding:.5rem 0}
+.mae-ucard .mae-bar i{background:#507d59}
+.mae-ucard .mae-bar:nth-child(2) i{background:#bd531a}
+.mae-ucard .mae-bar:nth-child(3) i{background:#d4a24c}
+@media(max-width:700px){.mae-bar{grid-template-columns:minmax(0,1fr) 3rem;gap:.35rem .6rem}.mae-bar div{grid-column:1 / -1;order:3}.mae-ucard{padding:1rem}}
+
+/* divider line (container width) above Map Analysis Expert */
+.mae-section{border-top:1px solid var(--line-2);margin-top:2.5rem;padding-top:3rem}
 </style>
 </head>
 <body>
@@ -5145,17 +5252,19 @@ const ATLAS_REGIONS=[["NE","https://geonode.indiaobservatory.org.in/catalogue/#/
 function regionCarousel(id,regions,ms){
   CAROUSELS[id]={i:0,n:regions.length,timer:null,ms:ms||6000};
   const nm=r=>Array.isArray(r)?r[0]:r, ur=r=>Array.isArray(r)?r[1]:null;
-  return `<div class="carousel" id="${id}">
-    <span class="car-auto">Auto-slide \u00b7 ${(ms||6000)/1000}s</span>
+  return `<div class="carousel rc" id="${id}">
+    <div class="rc-top">
+      <div class="rc-lbl"><span class="rc-ico"><svg class=svgi><use href=#i-map /></svg></span><div><b>Live map viewer</b><span>Pick a region, then pan, zoom and toggle layers</span></div></div>
+      <div class="rc-tabs car-dots" role="tablist">${regions.map((r,i)=>`<button class="car-dot rc-tab ${i?'':'on'}" role="tab" onclick="carSet('${id}',${i})">${nm(r)}</button>`).join("")}</div>
+    </div>
     <button class="car-nav prev" onclick="carGo('${id}',-1)" aria-label="Previous">\u2039</button>
     <button class="car-nav next" onclick="carGo('${id}',1)" aria-label="Next">\u203a</button>
     <div class="car-track" id="${id}-track">
-      ${regions.map((r,i)=>`<div class="car-slide"><div style="padding:18px 22px 8px;background:var(--panel-2)">
-        ${gnViewer(nm(r),i,ur(r))}
-        <div style="text-align:center"><span class="car-pill" style="position:static;display:inline-block;margin-top:14px">${nm(r)}</span></div>
+      ${regions.map((r,i)=>`<div class="car-slide"><div class="rc-slide">
+        <div class="rc-sh"><div><span class="rc-eyebrow">Atlas region \u00b7 ${i+1} of ${regions.length}</span><h4>${nm(r)}</h4></div>${ur(r)?`<a class="btn sm" href="${ur(r)}" target="_blank" rel="noopener">Open in GeoNode <svg class=svgi><use href=#i-external /></svg></a>`:''}</div>
+        <div class="rc-frame">${gnViewer(nm(r),i,ur(r))}</div>
       </div></div>`).join("")}
     </div>
-    <div class="car-dots">${regions.map((r,i)=>`<button class="car-dot ${i?'':'on'}" onclick="carSet('${id}',${i})" aria-label="${nm(r)}"></button>`).join("")}</div>
   </div>`;
 }
 
@@ -5172,11 +5281,10 @@ screens.mapstudio=()=>shell("#/insights",[{label:"Home",href:"#/home"},{label:"C
     ${regionCarousel('mapstudio-car',ATLAS_REGIONS)}
   </section>
 
-  <section class="section">
+  <section class="section mae-section">
     <div class="mae-head">
       <div><h3 class="mae-title">Map Analysis Expert</h3>
         <p class="sub">Upload a map image and get expert-level analysis and insights using the OpenRouter API.</p></div>
-      <span class="mae-chip"><svg class=svgi><use href=#i-sparkles /></svg> AI-assisted &middot; advisory</span>
     </div>
     <div class="mae">
       <div class="mae-l">
@@ -5263,12 +5371,12 @@ screens.mapstudio=()=>shell("#/insights",[{label:"Home",href:"#/home"},{label:"C
 
         <div class="mae-pane" id="mae-p-usage">
           <div class="mae-kpis">${[["Analyses this month","24"],["Tokens used","182k"],["Avg. response time","9.4 s"],["Success rate","96%"]].map(k=>`<div class="mae-kpi"><span>${k[0]}</span><b>${k[1]}</b></div>`).join("")}</div>
-          <h5 class="mae-sub">Usage by model</h5>
-          <div class="mae-bars">${[["Google Gemma 3 (27B)",62],["Llama 3.2 Vision (11B)",25],["Qwen2-VL (7B)",13]].map(m=>`<div class="mae-bar"><span>${m[0]}</span><div><i style="width:${m[1]}%"></i></div><em>${m[1]}%</em></div>`).join("")}</div>
-          <h5 class="mae-sub">Recent analyses</h5>
+          <div class="mae-ucard"><h5 class="mae-sub">Usage by model</h5>
+          <div class="mae-bars">${[["Google Gemma 3 (27B)",62],["Llama 3.2 Vision (11B)",25],["Qwen2-VL (7B)",13]].map(m=>`<div class="mae-bar"><span>${m[0]}</span><div><i style="width:${m[1]}%"></i></div><em>${m[1]}%</em></div>`).join("")}</div></div>
+          <div class="mae-ucard"><h5 class="mae-sub">Recent analyses</h5>
           <div class="tblwrap"><table class="mtable"><thead><tr><th>Date</th><th>Analysis type</th><th>Model</th><th>Time</th><th>Status</th></tr></thead><tbody>
             ${[["12 Nov 2026","General GIS map analysis","Gemma 3 (27B)","8.7 s","Done"],["10 Nov 2026","Land use & land cover","Gemma 3 (27B)","10.2 s","Done"],["07 Nov 2026","Water & watershed","Llama 3.2 (11B)","6.1 s","Done"],["02 Nov 2026","Change detection","Qwen2-VL (7B)","5.4 s","Failed"]].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${statusPill(r[4]==='Done'?'Published':'Rejected').replace(/>Published</,'>Done<').replace(/>Rejected</,'>Failed<')}</td></tr>`).join("")}
-          </tbody></table></div>
+          </tbody></table></div></div>
           <div class="mae-note"><svg class=svgi><use href=#i-clock /></svg> Sample usage data shown for this prototype.</div>
         </div>
       </div>
